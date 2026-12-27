@@ -11,3 +11,11 @@ python job_tracker.py update 1 interview
 ```
 Statuses: saved, applied, interview, offer, rejected.
 Data stored locally in `jobs.json` (not committed with personal data).
+
+## Money Agent
+```bash
+python money_agent.py gigs
+python money_agent.py freelance
+python money_agent.py pitch "CV writing" "warehouse team leader CV"
+```
+Gig finder checklist + freelance pitch helper. No auto-apply, no spending.
